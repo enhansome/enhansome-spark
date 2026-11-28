@@ -474,11 +474,11 @@
                 "id": 158256479,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T21:40:23Z",
+                "last_commit": "2026-11-28T15:30:49Z",
                 "open_issues": 965,
                 "owner": "apache",
                 "repo": "iceberg",
-                "stars": 9458,
+                "stars": 9460,
                 "topics": [
                   "apache",
                   "hacktoberfest",
@@ -526,11 +526,11 @@
                 "id": 76474200,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:02:11Z",
-                "open_issues": 3311,
+                "last_commit": "2026-11-28T20:57:04Z",
+                "open_issues": 3304,
                 "owner": "apache",
                 "repo": "hudi",
-                "stars": 6396,
+                "stars": 6397,
                 "topics": [
                   "apacheflink",
                   "apachehudi",
@@ -568,7 +568,7 @@
                 "open_issues": 392,
                 "owner": "hail-is",
                 "repo": "hail",
-                "stars": 1082,
+                "stars": 1083,
                 "topics": [
                   "bioinformatics",
                   "genetics",
@@ -634,7 +634,7 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:53:16Z",
-                "open_issues": 77,
+                "open_issues": 76,
                 "owner": "apache",
                 "repo": "sedona",
                 "stars": 2434,
@@ -742,11 +742,11 @@
                 "id": 843222,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T20:31:06Z",
-                "open_issues": 2173,
+                "last_commit": "2026-11-28T17:22:44Z",
+                "open_issues": 2174,
                 "owner": "scikit-learn",
                 "repo": "scikit-learn",
-                "stars": 68342,
+                "stars": 68359,
                 "topics": [
                   "data-analysis",
                   "data-science",
@@ -866,7 +866,7 @@
                 "id": 25181584,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T07:40:05Z",
+                "last_commit": "2026-11-28T19:48:40Z",
                 "open_issues": 47,
                 "owner": "h2oai",
                 "repo": "sparkling-water",
@@ -951,7 +951,7 @@
                 "id": 114619105,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:16:47Z",
+                "last_commit": "2026-11-28T19:09:39Z",
                 "open_issues": 536,
                 "owner": "apache",
                 "repo": "kyuubi",
@@ -987,7 +987,7 @@
                 "open_issues": 42,
                 "owner": "apache",
                 "repo": "livy",
-                "stars": 963,
+                "stars": 964,
                 "topics": [
                   "apachelivy",
                   "bigdata",
@@ -1013,7 +1013,7 @@
                 "open_issues": 13,
                 "owner": "apache",
                 "repo": "incubator-toree",
-                "stars": 750,
+                "stars": 748,
                 "topics": [
                   "toree"
                 ]
@@ -1664,7 +1664,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:43:43.455Z",
+    "last_updated": "2026-11-28T22:14:13.412Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Apache Spark packages and resources.",
